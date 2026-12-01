@@ -1,7 +1,7 @@
 {
   "company": "대한전선",
   "corp_code": "00113207",
-  "updated_at": "2026-11-01T18:30:23",
+  "updated_at": "2026-12-01T14:30:14",
   "records": [
     {
       "revenue": 1688712586000,
@@ -1507,6 +1507,41 @@
       "dso": null,
       "cfo_conversion_pct": 360.6,
       "free_cash_flow": -317977621057
+    },
+    {
+      "revenue": 1176409636239,
+      "cost_of_sales": 1103348750106,
+      "gross_profit": 73060886133,
+      "operating_income": 30872413099,
+      "profit_before_tax": 40876225752,
+      "net_income": 33704313478,
+      "current_assets": 2790338320825,
+      "total_assets": 4046795550237,
+      "cash": 539103125365,
+      "receivables": null,
+      "inventory": 1176146803035,
+      "current_liabilities": 1564814331034,
+      "total_liabilities": 2066665504990,
+      "total_equity": 1980130045247,
+      "operating_cash_flow": -314568052964,
+      "capex": null,
+      "year": 2026,
+      "report_code": "11014",
+      "category": "quarterly",
+      "period": "2026-11014",
+      "revenue_growth_pct": 37.6,
+      "gross_margin_pct": 6.21,
+      "operating_margin_pct": 2.62,
+      "net_margin_pct": 2.87,
+      "roa_pct": 0.83,
+      "roe_pct": 1.7,
+      "current_ratio_pct": 178.32,
+      "quick_ratio_pct": 103.16,
+      "debt_to_equity_pct": 104.37,
+      "inventory_turnover": 0.94,
+      "dso": null,
+      "cfo_conversion_pct": -933.32,
+      "free_cash_flow": -314568052964
     }
   ]
 }
